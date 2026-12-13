@@ -404,8 +404,8 @@ const GAXmasAlbumsCategory: CategoryMetadata = {
       alternatives: [],
     },
     {
-      name: "Bing Cosby",
-      image: "bing-cosby.png",
+      name: "Bing Crosby",
+      image: "bing-crosby.png",
       alternatives: [],
     },
     {
@@ -765,7 +765,7 @@ const GAXmasCitiesCategory: CategoryMetadata = {
     },
     {
       name: "Washington D.C.",
-      image: "washington-dc.png",
+      image: "washington-d-c.png",
       alternatives: ["Washington DC", "DC", "D.C.", "Washington"],
     },
     {
@@ -1012,9 +1012,14 @@ const GAXmasGiftsCategory: CategoryMetadata = {
       alternatives: ["Television", "Smart TV", "Flat Screen"],
     },
     {
-      name: "Eyeshadow",
-      image: "eyeshadow.png",
-      alternatives: ["makeup", "Eyeshadow Palette", "Eye Shadow", "Cosmetics"],
+      name: "Makeup",
+      image: "makeup.png",
+      alternatives: [
+        "Eyeshadow",
+        "Eyeshadow Palette",
+        "Eye Shadow",
+        "Cosmetics",
+      ],
     },
     {
       name: "Stuffed Animals",
@@ -1034,7 +1039,7 @@ const GAXmasGiftsCategory: CategoryMetadata = {
     },
     {
       name: "iPad",
-      image: "ipad.png",
+      image: "tablet-ipad.png",
       alternatives: ["tablet", "Apple iPad", "iPads"],
     },
     {
@@ -1043,18 +1048,13 @@ const GAXmasGiftsCategory: CategoryMetadata = {
       alternatives: ["switch", "switch 2", "the switch", "Nintendo"],
     },
     {
-      name: "Balls",
-      image: "balls.png",
-      alternatives: [
-        "Sports Equipment",
-        "Basketball",
-        "Soccer Ball",
-        "Sports Balls",
-      ],
+      name: "Sports Equipment",
+      image: "sports-equipment.png",
+      alternatives: ["Balls", "Basketball", "Soccer Ball", "Sports Balls"],
     },
     {
       name: "Bicycle",
-      image: "bicycle.png",
+      image: "bike.png",
       alternatives: ["bike", "Bicycles", "Bikes"],
     },
     {
@@ -1084,12 +1084,12 @@ const GAXmasGiftsCategory: CategoryMetadata = {
     },
     {
       name: "Shirts",
-      image: "shirts.png",
+      image: "clothing.png",
       alternatives: ["T-Shirts", "Clothing", "Shirt", "T-Shirt", "Tees"],
     },
     {
       name: "Money",
-      image: "money.png",
+      image: "cash.png",
       alternatives: [
         "Cash",
         "20 bucks",
@@ -1136,7 +1136,7 @@ const GAXmasGiftsCategory: CategoryMetadata = {
     },
     {
       name: "Tumbler",
-      image: "tumbler.png",
+      image: "stanley-cup.png",
       alternatives: [
         "Stanley",
         "Stanley Cup",
@@ -1147,7 +1147,7 @@ const GAXmasGiftsCategory: CategoryMetadata = {
     },
     {
       name: "Jewelry Box",
-      image: "jewelry-box.png",
+      image: "jewelry.png",
       alternatives: [
         "Jewelry",
         "Jewelry Bag",
@@ -1158,7 +1158,7 @@ const GAXmasGiftsCategory: CategoryMetadata = {
     },
     {
       name: "Activity Books",
-      image: "activity-books.png",
+      image: "books.png",
       alternatives: [
         "books",
         "Activity Book",
@@ -1167,9 +1167,9 @@ const GAXmasGiftsCategory: CategoryMetadata = {
       ],
     },
     {
-      name: "Lego",
-      image: "lego.png",
-      alternatives: ["LEGO", "Legos", "LEGOs", "Lego Set", "Building Blocks"],
+      name: "LEGOs",
+      image: "legos.png",
+      alternatives: ["LEGO", "Legos", "Lego Set", "Building Blocks"],
     },
     {
       name: "Couch",
@@ -1240,12 +1240,12 @@ const GAXmasMoviesCategory: CategoryMetadata = {
     },
     {
       name: "The Nightmare Before Christmas",
-      image: "the-nightmare-before-christmas.png",
+      image: "nightmare-before-christmas.png",
       alternatives: ["Nightmare Before Christmas"],
     },
     {
       name: "The Polar Express",
-      image: "the-polar-express.png",
+      image: "polar-express.png",
       alternatives: ["Polar Express"],
     },
     {
@@ -1305,7 +1305,7 @@ const GAXmasMoviesCategory: CategoryMetadata = {
     },
     {
       name: "The Christmas Chronicles",
-      image: "the-christmas-chronicles.png",
+      image: "christmas-chronicles.png",
       alternatives: ["Christmas Chronicles"],
     },
     {
@@ -1340,7 +1340,7 @@ const GAXmasMoviesCategory: CategoryMetadata = {
     },
     {
       name: "The Muppet Christmas Carol",
-      image: "the-muppet-christmas-carol.png",
+      image: "muppet-christmas-carol.png",
       alternatives: [
         "Muppets Christmas Carol",
         "Muppet Christmas Carol",
