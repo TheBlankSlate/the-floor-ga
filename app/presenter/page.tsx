@@ -872,13 +872,13 @@ export default function PresenterPage({
           >
             View available categories
           </Link>
-          <Link
+          {/* <Link
             className="font-semibold text-base text-center"
             href="/community"
             prefetch={false}
           >
             Community categories
-          </Link>
+          </Link> */}
           <Link
             className="font-semibold text-base text-center"
             href="/about"
