@@ -47,7 +47,7 @@ export default function PresenterPage({
     example: ResolvedExample;
   }>();
   const [gameDetails, setGameDetails] = useState<GameDetails | undefined>(
-    undefined
+    undefined,
   );
   const [liveGameDetails, setLiveGameDetails] = useLocalStorage<
     GameDetails | undefined
@@ -77,7 +77,7 @@ export default function PresenterPage({
       ...(liveGameDetails?.data?.map((piece) => piece.category) ?? []),
       roundDetails?.category,
     ],
-    [liveGameDetails, roundDetails?.category]
+    [liveGameDetails, roundDetails?.category],
   );
   const { categories: communityCategories } = useCommunityCategories(inPlay);
 
@@ -103,7 +103,10 @@ export default function PresenterPage({
       return debugExamples;
     }
 
-    return resolveCategory(roundDetails.category, communityCategories)?.examples ?? [];
+    return (
+      resolveCategory(roundDetails.category, communityCategories)?.examples ??
+      []
+    );
   }, [roundDetails?.category, debugExamples, communityCategories]);
 
   const channel = new BroadcastChannel("the-floor-projector");
@@ -123,7 +126,7 @@ export default function PresenterPage({
     const newWindow = window.open(
       `/demo?category=${encodeURIComponent(demoDetails?.category ?? "")}`,
       "debug",
-      "fullscreen=yes"
+      "fullscreen=yes",
     );
 
     setDemoDetails(undefined);
@@ -259,7 +262,7 @@ export default function PresenterPage({
     // Get available categories (not used by other players)
     const getAvailableCategories = (currentCategory?: CategoryId) =>
       listSelectableCategories(communityCategories).filter(
-        ({ id }) => !usedCategories.has(id) || id === currentCategory
+        ({ id }) => !usedCategories.has(id) || id === currentCategory,
       );
 
     const handleAddPlayer = () => {
@@ -453,7 +456,7 @@ export default function PresenterPage({
                                     ? `${name} (community)`
                                     : name}
                                 </option>
-                              )
+                              ),
                             )}
                           </select>
                           <div className="flex gap-2">
@@ -485,7 +488,7 @@ export default function PresenterPage({
                             >
                               {categoryDisplayName(
                                 player.category,
-                                communityCategories
+                                communityCategories,
                               )}
                             </p>
                           </div>
@@ -572,7 +575,7 @@ export default function PresenterPage({
                   <option key={id} value={id}>
                     {source === "community" ? `${name} (community)` : name}
                   </option>
-                )
+                ),
               )}
             </select>
           </label>
@@ -861,7 +864,7 @@ export default function PresenterPage({
           <FloorButton
             variant="rectangular"
             className="font-semibold text-base"
-            onClick={() => setDemoDetails({ category: "Apps" })}
+            onClick={() => setDemoDetails({ category: "GA Christmas Albums" })}
           >
             Start Single Round
           </FloorButton>
