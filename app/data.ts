@@ -1622,7 +1622,7 @@ const GAXmasSongLyricsCategory: CategoryMetadata = {
   ],
 };
 
-const GAXmasTvShowsCategory: CategoryMetadata = {
+const GAXmasTVShowsCategory: CategoryMetadata = {
   name: "GA Christmas TV Shows",
   folder: "ga-xmas-tv-shows",
   examples: [
